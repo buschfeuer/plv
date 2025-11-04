@@ -1,0 +1,5 @@
+{
+  "name": "PlenaVita Health Advisor",
+  "description": "A virtual assistant for the PlenaVita center, providing empathetic and professional advice on services based on user health concerns, guiding them from initial therapy to long-term wellness.",
+  "requestFramePermissions": []
+}
