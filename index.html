@@ -131,6 +131,32 @@
             </div>
           </div>
         </div>
+
+        <!-- === TEIL 3: CHATBOT-INHALTE AKTUALISIEREN === -->
+        <div>
+          <h2 class="text-2xl font-semibold mb-4 border-b-2 border-blue-600 pb-2">Teil 3: Chatbot-Inhalte einfach aktualisieren</h2>
+          <p class="mb-6 p-4 bg-blue-100 border-l-4 border-blue-500 text-blue-800 rounded-r-lg">
+            Um es Ihnen leichter zu machen, die Antworten, das Wissen und die Persönlichkeit des Chatbots zu ändern, wurden alle Anweisungen in eine zentrale Datei ausgelagert.
+          </p>
+
+          <div class="flex items-start gap-4 mb-6">
+            <div class="step-number" style="background-color: #2563eb;">1</div>
+            <div>
+              <h3 class="text-xl font-semibold mb-2">Inhaltsdatei bearbeiten</h3>
+              <p class="mb-2">Öffnen Sie die Datei `prompt.mjs` im `proxy-server`-Verzeichnis.</p>
+              <pre><code>/proxy-server/prompt.mjs</code></pre>
+              <p class="mt-2">In dieser Datei finden Sie die gesamte Systemanweisung (`SYSTEM_INSTRUCTION`). Hier können Sie die Wissensbasis (z.B. neue URLs hinzufügen), die Verhaltensregeln oder die Tonalität des Chatbots anpassen. Alle Änderungen am Inhalt des Bots geschehen nur noch in dieser einen Datei.</p>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-4 mb-6">
+            <div class="step-number" style="background-color: #2563eb;">2</div>
+            <div>
+              <h3 class="text-xl font-semibold mb-2">Änderungen live schalten</h3>
+              <p>Nachdem Sie die `prompt.mjs`-Datei gespeichert haben, laden Sie Ihre Änderungen auf GitHub hoch. Wenn Sie Vercel (oder einen ähnlichen Dienst) verwenden, wird dieser die Änderung automatisch erkennen und Ihren Proxy-Server mit den neuen Anweisungen aktualisieren. Es ist kein weiterer Schritt notwendig.</p>
+            </div>
+          </div>
+        </div>
       </div>
 
       <div class="mt-12 text-center p-6 bg-green-100 border border-green-500 text-green-800 rounded-lg">

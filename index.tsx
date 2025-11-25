@@ -70,14 +70,20 @@ let chatCloseIcon: SVGElement;
 // --- Helper Functions ---
 const parseMarkdown = (text) => {
     let html = text
+      // Links: [text](url) -> <a href="url">text</a>
+      .replace(/\[([^\]]+)\]\((https?:\/\/[^\)]+)\)/g, '<a href="$2" target="_blank" rel="noopener noreferrer" class="text-[#005951] underline hover:text-[#004a44] font-medium">$1</a>')
+      // Bold
       .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+      // Italic
       .replace(/\*(.*?)\*/g, '<em>$1</em>')
+      // Unordered list items
       .replace(/^- (.*$)/gm, '<li>$1</li>');
 
+    // Wrap list items in <ul>
     if (html.includes('<li>')) {
        const listItems = html.match(/<li>.*<\/li>/g)?.join('') || '';
        const nonListItems = html.replace(/<li>.*<\/li>/g, '').replace(/^\s*[\r\n]/gm, '');
-       html = `<ul class="list-disc list-outside pl-5">${listItems}</ul>${nonListItems}`;
+       html = `<ul class="list-disc list-outside pl-5 space-y-1">${listItems}</ul>${nonListItems}`;
     }
     return html;
 };
